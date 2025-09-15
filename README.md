@@ -32,7 +32,7 @@ Worked with a single table: **`online_sales`**
 
 ###  ER Diagram
 
-[View ER Diagram](https://dbdiagram.io/d/example-diagram)
+![View ER Diagram](https://github.com/Aastha-collab/Task-9-Sales-Trend-Analysis-Using-Aggregations/blob/9b01206cefa81ab5ca38fbfa125363290d163e5f/Sales%20analysis%20ER.png)
 
 > 🔹 Since this task involves only one table, the diagram is simple (no relationships with other tables).
 
@@ -77,7 +77,7 @@ FROM online_sales
 GROUP BY EXTRACT(YEAR FROM order_date), EXTRACT(MONTH FROM order_date)
 ORDER BY year, month;
 ```
-[View Table Schema](https://lucid.app/lucidchart/example-table)
+![View Table Schema](https://github.com/Aastha-collab/Task-9-Sales-Trend-Analysis-Using-Aggregations/blob/96435f172f56994fc2cc99f479f3936c20cba4bb/Rev%20%26%20order.png)
 
 ### Filter for 2023 Only
 
@@ -91,7 +91,7 @@ WHERE EXTRACT(YEAR FROM order_date) = 2023
 GROUP BY EXTRACT(MONTH FROM order_date)
 ORDER BY month;
 ```
-[View Table Schema](https://lucid.app/lucidchart/example-table)
+![View Table Schema](https://github.com/Aastha-collab/Task-9-Sales-Trend-Analysis-Using-Aggregations/blob/96435f172f56994fc2cc99f479f3936c20cba4bb/Filter.png)
 
 ### Top 5 Revenue-Generating Months
 
@@ -105,7 +105,7 @@ GROUP BY EXTRACT(YEAR FROM order_date), EXTRACT(MONTH FROM order_date)
 ORDER BY total_revenue DESC
 LIMIT 5;
 ```
-[View Table Schema](https://lucid.app/lucidchart/example-table)
+![View Table Schema](https://github.com/Aastha-collab/Task-9-Sales-Trend-Analysis-Using-Aggregations/blob/96435f172f56994fc2cc99f479f3936c20cba4bb/Top%20performing%20month.png)
 ---
 
 #  Insights
